@@ -1,7 +1,7 @@
 import axios from "axios"
 import { Cookies } from "react-cookie";
 
-export const baseURL = 'https://app.famunitehealthcare.com'
+export const baseURL = 'https://app.famunitehealthcare.com/'
 
 export const AxiosInstanse = axios.create({baseURL,})
 
